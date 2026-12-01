@@ -1,0 +1,11 @@
+CITY LAUNDRY No.4 / STAFF RECORD
+
+[DISMISSED, last 30 days]
+Ashby   night shift   "repeated attempts to open the shift scheduler from a floor terminal"
+Lind    day shift     "absence"
+Marek   day shift     "equipment damage"
+
+[ACTIVE]
+Hale    night shift   supervisor
+Voss    day shift     cashier
+Dane    day shift     delivery

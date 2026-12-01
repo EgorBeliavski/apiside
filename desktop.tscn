@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bf640dtti31ub"]
+
+[ext_resource type="Script" uid="uid://d0vma721s5ct5" path="res://desktop.gd" id="1_my12u"]
+
+[node name="Desktop" type="Control" unique_id=2125135689]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_my12u")

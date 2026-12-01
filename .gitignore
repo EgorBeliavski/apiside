@@ -1,0 +1,19 @@
+
+# Godot generated files
+.godot/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Godot export files (local configuration)
+export.cfg

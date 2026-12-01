@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://pkia6vflqgig"]
+
+[ext_resource type="Script" uid="uid://dcv1qssvsmhh" path="res://dialogue_box.gd" id="1_senjy"]
+
+[node name="dialogue_box" type="Control" unique_id=26195394]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_senjy")
+
+[node name="Panel" type="Panel" parent="." unique_id=1395726824]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="NameLabel" type="Label" parent="Panel" unique_id=373790332]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="DialogueLabel" type="Label" parent="Panel" unique_id=1243352965]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dnxsbb0qbhmc0"]
+
+[ext_resource type="Script" uid="uid://q5i1pgnjh0p2" path="res://filemanager.gd" id="1_1x45q"]
+
+[node name="Node2D" type="Panel" unique_id=2056422652]
+script = ExtResource("1_1x45q")
